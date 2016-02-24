@@ -1,3 +1,5 @@
+80 列宽
+
 ### Style-Assembly
 
 Wheel 的汇编使用 Yasm 汇编器，Intel 语法，每个指令前空4格，指令的操作数对齐。
