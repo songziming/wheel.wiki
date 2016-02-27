@@ -1,7 +1,7 @@
 # Wheel Wiki Index
 
-- [Home](Home.md)
-- [Coding Style](coding_style.md)
+- [[Home]]
+- [Coding Style](coding_style)
 - Memory Management
-    - [[overview]]
-    - [Page Alloc](memory/page_alloc.md)
+    - Overview: [[mm_overview]]
+    - Page Alloc: [[mm_page_alloc]]
